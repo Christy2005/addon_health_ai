@@ -1,0 +1,7 @@
+gradio
+faiss-cpu
+sentence-transformers
+langchain
+langchain-groq
+python-dotenv
+pymupdf

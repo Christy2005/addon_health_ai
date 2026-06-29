@@ -1,0 +1,59 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+*.db
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+
+# -----------------------------
+# VS Code
+# -----------------------------
+.vscode/
+
+# -----------------------------
+# Jupyter
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# Cache
+# -----------------------------
+.pytest_cache/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# -----------------------------
+# Operating System
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Uploaded Blood Reports
+# -----------------------------
+uploads/
+*.pdf
+
+# -----------------------------
+# FAISS / RAG
+# -----------------------------
+rag/diet_index.faiss
+rag/documents.pkl
+
+# -----------------------------
+# Hugging Face Cache (Optional)
+# -----------------------------
+.huggingface/

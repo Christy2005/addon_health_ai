@@ -1,0 +1,7 @@
+Test_Name,Low_Threshold,High_Threshold,Condition,Diet_Recommendation
+Hemoglobin,12,17.5,Anemia,"Increase iron-rich foods such as spinach, lentils, beans, lean meat and consume vitamin C-rich foods."
+HbA1c,4,6.5,Diabetes,"Choose whole grains, vegetables, legumes and avoid sugary foods and drinks."
+LDL Cholesterol,0,160,High LDL Cholesterol,"Reduce saturated fats, eat oats, fruits, vegetables and nuts."
+Vitamin D,20,100,Vitamin D Deficiency,"Include fortified dairy, fatty fish, egg yolks and get safe sunlight exposure."
+Vitamin B12,200,900,Vitamin B12 Deficiency,"Consume dairy products, eggs, fish or fortified cereals."
+Ferritin,30,400,Iron Deficiency,"Increase iron-rich foods and pair them with vitamin C-rich foods."
